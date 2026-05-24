@@ -4,7 +4,7 @@ A collaborative platform for software teams to report bugs and suggest features.
 
 ## Live URL
 
-`https://your-deployment-url.onrender.com`
+`https://devpulse-e6s7.onrender.com/`
 
 ## Features
 
@@ -28,7 +28,7 @@ A collaborative platform for software teams to report bugs and suggest features.
 ## Local Setup
 
 ```bash
-git clone https://github.com/yourusername/devpulse.git
+git clone https://github.com/Tanbirul99/devpulse.git
 cd devpulse
 npm install
 cp .env.example .env   # fill in your values
@@ -38,8 +38,8 @@ npm run dev
 ## Environment Variables
 
 ```
-DATABASE_URL=postgresql://...
-JWT_SECRET=your_secret
+DATABASE_URL=postgresql://neondb_owner:npg_wosf6m5FqHud@ep-curly-hall-aoim38ux-pooler.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
+JWT_SECRET=a6ae76631a6540c086f8ae5f2ba3eb5adfc0f04d3d066d8bb9ad4b53014d26cd48d16b58aa1f7415933f5a81a4d7a97a
 PORT=3000
 NODE_ENV=development
 ```
