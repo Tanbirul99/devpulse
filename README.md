@@ -4,7 +4,7 @@ A collaborative platform for software teams to report bugs and suggest features.
 
 ## Live URL
 
-`https://your-deployment-url.onrender.com`
+`https://devpulse-e6s7.onrender.com/`
 
 ## Features
 
